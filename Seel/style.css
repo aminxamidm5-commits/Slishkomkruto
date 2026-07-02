@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+body{
+    text-shadow: 4px 3px 4px  #76B900;
+}
+.input1{
+    padding: 14px 94px 14px 14px;
+}
+.img1{
+    transform: translate(-30px, 5px);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 38px 25px 42px;
+
+}
+.links_div{
+    display: flex;
+    gap: 40px;
+    padding: 19px;
+}
+.box1{
+    padding: 14px;
+    color: white;
+}
+.header_btn{
+    background-color: #76B900;
+    border: none;
+    padding: 18px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+}
+header{
+ background-color: black;
+ height: 50vh;
+}
+h1{
+    color: white;
+     padding-bottom: 89px;
+    font-size: 40px;
+}
+.header_section{
+    background-image: url(img/slider2\ 2.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 30px 35px 0px 45px;
+}
+.h2{
+    font-weight: 700;
+    font-size: 48px;
+    text-align: center;
+    padding: 12px;
+}
+.card_box{
+    width: 290px;
+    height: 302px;
+}
+.card{
+    width: 290px;
+    height: 302px;
+    text-align: center;
+    box-shadow: 2px 5px 20px 3px #9ee291;
+}
+main{
+    height: 1000px;
+}  
+.img_2{
+    transform: translate(15px, 3px);
+}
+.section_main{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 40px 30px 40px 50px;
+}
+.h22{
+    font-weight: 700;
+    font-size: 48px;
+    color: #67B900;
+}
+.button_main{
+    background-color: #76B900;
+    border: none;
+    padding: 20px 32px;    
+}
+.section_4{
+    display: flex;
+     justify-content: space-between;
+     padding: 2px 27px 7px 53px;
+}
+main{
+    background-color:  #F5F5F5;
+}
+.footer_btn{
+     background-color: #76B900;
+    border: none;
+    padding: 20px 32px;
+    font-size: 16px;
+
+}
+footer{
+   
+    padding: 65px;
+    align-items: center;
+}
+.footer_section1{
+    display: flex;
+    gap: 41px;
+}
+.text_h2{
+    color: #67B900;
+    text-shadow: none;
+    font-size: 48px;
+}
+.footer_text1{
+    font-size: 18px;
+    text-shadow: none;
+}
